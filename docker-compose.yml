@@ -23,7 +23,7 @@ services:
      - 8080:80
  
  db:
-   image: mariadb:11.4
+   image: mariadb:13.1
    container_name: woocommerce-db
    volumes:
      - db_data:/var/lib/mysql
